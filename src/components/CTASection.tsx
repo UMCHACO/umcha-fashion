@@ -61,7 +61,7 @@ export const CTASection = () => {
           <div className="mt-16 flex flex-col md:flex-row items-center justify-center gap-8 text-primary-foreground/60">
             <div className="flex items-center gap-2">
               <div className="w-2 h-2 bg-secondary rounded-full animate-pulse"></div>
-              <span className="text-sm">No Credit Card Required</span>
+              <span className="text-sm">AI Shopping</span>
             </div>
             <div className="flex items-center gap-2">
               <div className="w-2 h-2 bg-primary rounded-full animate-pulse delay-300"></div>
@@ -69,7 +69,7 @@ export const CTASection = () => {
             </div>
             <div className="flex items-center gap-2">
               <div className="w-2 h-2 bg-secondary-light rounded-full animate-pulse delay-700"></div>
-              <span className="text-sm">Exclusive Beta Features</span>
+              <span className="text-sm">Returns Fixed</span>
             </div>
           </div>
         </div>
