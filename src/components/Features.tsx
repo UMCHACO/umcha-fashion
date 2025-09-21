@@ -1,28 +1,28 @@
 import { FeatureCard } from "@/components/FeatureCard";
-import { ShoppingBag, Bot, Shirt, TrendingUp } from "lucide-react";
+import { Globe, Brain, Monitor, BarChart3 } from "lucide-react";
 
 export const Features = () => {
   const features = [
     {
-      icon: ShoppingBag,
+      icon: Globe,
       title: "Universal Platform Management",
       description: "One app seamlessly integrates with all major e-commerce platforms for unified shopping experience.",
       gradient: "from-primary/10 to-primary-light/5"
     },
     {
-      icon: Bot,
+      icon: Brain,
       title: "AI Personal Shopper",
       description: "Intelligent agents handle cart consolidation, returns automation, and personalized styling recommendations.",
       gradient: "from-secondary/10 to-secondary-light/5"
     },
     {
-      icon: Shirt,
+      icon: Monitor,
       title: "Smart Wardrobe Sync",
       description: "Virtual closet management with AI-driven outfit suggestions and personalized style recommendations.",
       gradient: "from-primary-light/10 to-secondary/5"
     },
     {
-      icon: TrendingUp,
+      icon: BarChart3,
       title: "Seller Empowerment",
       description: "Enable fashion sellers to scale across platforms with unified dashboard management and analytics.",
       gradient: "from-secondary-light/10 to-primary/5"

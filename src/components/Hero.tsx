@@ -35,11 +35,8 @@ export const Hero = () => {
         </div>
 
         {/* Main Heading */}
-        <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold text-primary-foreground mb-6 leading-tight">
+        <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold text-transparent bg-gradient-to-r from-primary-light to-secondary bg-clip-text mb-6 leading-tight">
           UMCHA
-          <span className="block text-transparent bg-gradient-to-r from-primary-light to-secondary bg-clip-text">
-            3
-          </span>
         </h1>
 
         {/* Subtitle */}
@@ -66,10 +63,6 @@ export const Hero = () => {
 
         {/* Stats or Social Proof */}
         <div className="mt-16 flex flex-col md:flex-row items-center justify-center gap-8 text-primary-foreground/60">
-          <div className="flex items-center gap-2">
-            <div className="w-2 h-2 bg-secondary rounded-full animate-pulse"></div>
-            <span className="text-sm">Early Access Available</span>
-          </div>
           <div className="flex items-center gap-2">
             <div className="w-2 h-2 bg-primary rounded-full animate-pulse delay-300"></div>
             <span className="text-sm">AI-First Platform</span>
