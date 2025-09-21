@@ -64,12 +64,16 @@ export const Hero = () => {
         {/* Stats or Social Proof */}
         <div className="mt-16 flex flex-col md:flex-row items-center justify-center gap-8 text-primary-foreground/60">
           <div className="flex items-center gap-2">
+            <div className="w-2 h-2 bg-secondary rounded-full animate-pulse"></div>
+            <span className="text-sm">AI Shopping</span>
+          </div>
+          <div className="flex items-center gap-2">
             <div className="w-2 h-2 bg-primary rounded-full animate-pulse delay-300"></div>
-            <span className="text-sm">AI-First Platform</span>
+            <span className="text-sm">Returns Fixed</span>
           </div>
           <div className="flex items-center gap-2">
             <div className="w-2 h-2 bg-secondary-light rounded-full animate-pulse delay-700"></div>
-            <span className="text-sm">Multi-Platform Integration</span>
+            <span className="text-sm">Styling Revamped</span>
           </div>
         </div>
       </div>
