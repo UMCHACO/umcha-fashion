@@ -5,7 +5,7 @@ export const Features = () => {
   const features = [
     {
       icon: Globe,
-      title: "Universal Platform Management",
+      title: "Buy from any platform",
       description: "One app seamlessly integrates with all major e-commerce platforms for unified shopping experience.",
       gradient: "from-primary/10 to-primary-light/5"
     },
@@ -23,7 +23,7 @@ export const Features = () => {
     },
     {
       icon: BarChart3,
-      title: "Seller Empowerment",
+      title: "Customer Sizing and Try On",
       description: "Enable fashion sellers to scale across platforms with unified dashboard management and analytics.",
       gradient: "from-secondary-light/10 to-primary/5"
     }

@@ -89,7 +89,7 @@ export const CTASection = () => {
           {/* Description */}
           <p className="text-xl text-primary-foreground/80 mb-12 max-w-2xl mx-auto leading-relaxed">
             Join thousands of fashion enthusiasts and sellers who are already revolutionizing 
-            their e-commerce experience with UMCHA 3's AI-powered platform.
+            their e-commerce experience with UMCHA's AI-powered platform.
           </p>
 
           {/* Email Input & CTA Buttons */}
@@ -114,14 +114,6 @@ export const CTASection = () => {
                 {!isLoading && <ArrowRight className="ml-2 w-5 h-5 transition-transform group-hover:translate-x-1" />}
               </Button>
             </div>
-            
-            <Button 
-              variant="outline" 
-              size="lg"
-              className="bg-card/10 backdrop-blur-sm border-primary-foreground/20 text-primary-foreground hover:bg-card/20 hover:border-primary-foreground/40"
-            >
-              Learn More
-            </Button>
           </div>
 
           {/* Trust Indicators */}
