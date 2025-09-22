@@ -1,10 +1,66 @@
 import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
 import { ArrowRight, Mail } from "lucide-react";
+import { supabase } from "@/integrations/supabase/client";
+import { useState } from "react";
+import { useToast } from "@/hooks/use-toast";
 
 export const CTASection = () => {
-  const handleJoinWaitlist = () => {
-    // Placeholder for waitlist functionality
-    console.log("Join waitlist clicked");
+  const [email, setEmail] = useState("");
+  const [isLoading, setIsLoading] = useState(false);
+  const { toast } = useToast();
+
+  const handleJoinWaitlist = async () => {
+    if (!email) {
+      toast({
+        title: "Email required",
+        description: "Please enter your email address",
+        variant: "destructive"
+      });
+      return;
+    }
+
+    if (!/\S+@\S+\.\S+/.test(email)) {
+      toast({
+        title: "Invalid email",
+        description: "Please enter a valid email address",
+        variant: "destructive"
+      });
+      return;
+    }
+
+    setIsLoading(true);
+    try {
+      const { error } = await supabase
+        .from('waitlist')
+        .insert([{ email }]);
+
+      if (error) {
+        if (error.code === '23505') {
+          toast({
+            title: "Already on waitlist",
+            description: "This email is already registered for the waitlist",
+            variant: "destructive"
+          });
+        } else {
+          throw error;
+        }
+      } else {
+        toast({
+          title: "Welcome to the waitlist!",
+          description: "We'll notify you when UMCHA launches"
+        });
+        setEmail("");
+      }
+    } catch (error) {
+      toast({
+        title: "Something went wrong",
+        description: "Please try again later",
+        variant: "destructive"
+      });
+    } finally {
+      setIsLoading(false);
+    }
   };
 
   return (
@@ -36,17 +92,28 @@ export const CTASection = () => {
             their e-commerce experience with UMCHA 3's AI-powered platform.
           </p>
 
-          {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <Button 
-              variant="hero" 
-              size="lg"
-              onClick={handleJoinWaitlist}
-              className="group"
-            >
-              Join Waitlist Now
-              <ArrowRight className="ml-2 w-5 h-5 transition-transform group-hover:translate-x-1" />
-            </Button>
+          {/* Email Input & CTA Buttons */}
+          <div className="flex flex-col gap-6 items-center">
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-4 max-w-lg w-full">
+              <Input
+                type="email"
+                placeholder="Enter your email"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                className="bg-card/10 backdrop-blur-sm border-primary-foreground/20 text-primary-foreground placeholder:text-primary-foreground/60 focus:border-primary focus:ring-primary"
+                onKeyPress={(e) => e.key === 'Enter' && handleJoinWaitlist()}
+              />
+              <Button 
+                variant="hero" 
+                size="lg"
+                onClick={handleJoinWaitlist}
+                disabled={isLoading}
+                className="group whitespace-nowrap"
+              >
+                {isLoading ? "Joining..." : "Join Waitlist Now"}
+                {!isLoading && <ArrowRight className="ml-2 w-5 h-5 transition-transform group-hover:translate-x-1" />}
+              </Button>
+            </div>
             
             <Button 
               variant="outline" 
