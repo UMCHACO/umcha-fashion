@@ -42,7 +42,7 @@ export const Features = () => {
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
             Everything You Need for
             <span className="block text-transparent bg-gradient-primary bg-clip-text">
-              Fashion Success
+              Shop Fashion
             </span>
           </h2>
           
