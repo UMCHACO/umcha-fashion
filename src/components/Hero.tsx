@@ -1,28 +1,15 @@
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { ArrowRight, Sparkles, Shirt, Crown, Watch, Gem, Scissors, Palette } from "lucide-react";
+import { ArrowRight, Sparkles } from "lucide-react";
 import heroImage from "@/assets/hero-fashion-tech.jpg";
 import { supabase } from "@/integrations/supabase/client";
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { useToast } from "@/hooks/use-toast";
 
 export const Hero = () => {
   const [email, setEmail] = useState("");
   const [isLoading, setIsLoading] = useState(false);
-  const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
   const { toast } = useToast();
-
-  useEffect(() => {
-    const handleMouseMove = (e: MouseEvent) => {
-      setMousePosition({
-        x: (e.clientX / window.innerWidth - 0.5) * 2,
-        y: (e.clientY / window.innerHeight - 0.5) * 2,
-      });
-    };
-
-    window.addEventListener('mousemove', handleMouseMove);
-    return () => window.removeEventListener('mousemove', handleMouseMove);
-  }, []);
 
   const handleJoinWaitlist = async () => {
     if (!email) {
@@ -89,67 +76,11 @@ export const Hero = () => {
         <div className="absolute inset-0 bg-gradient-hero/80"></div>
       </div>
 
-      {/* Scattered Fashion Items */}
+      {/* Floating Elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        {/* Fashion Icons that scatter on mouse move */}
-        <div 
-          className="absolute top-20 left-10 text-primary/30 transition-transform duration-300 ease-out"
-          style={{
-            transform: `translate(${mousePosition.x * 20}px, ${mousePosition.y * 15}px) rotate(${mousePosition.x * 5}deg)`
-          }}
-        >
-          <Shirt className="w-8 h-8" />
-        </div>
-        
-        <div 
-          className="absolute top-32 right-16 text-secondary/30 transition-transform duration-500 ease-out"
-          style={{
-            transform: `translate(${mousePosition.x * -15}px, ${mousePosition.y * 20}px) rotate(${mousePosition.x * -8}deg)`
-          }}
-        >
-          <Crown className="w-6 h-6" />
-        </div>
-        
-        <div 
-          className="absolute bottom-40 left-20 text-primary-light/30 transition-transform duration-400 ease-out"
-          style={{
-            transform: `translate(${mousePosition.x * 25}px, ${mousePosition.y * -10}px) rotate(${mousePosition.y * 6}deg)`
-          }}
-        >
-          <Watch className="w-7 h-7" />
-        </div>
-        
-        <div 
-          className="absolute top-1/2 left-1/4 text-secondary-light/30 transition-transform duration-600 ease-out"
-          style={{
-            transform: `translate(${mousePosition.x * -20}px, ${mousePosition.y * 25}px) rotate(${mousePosition.x * 10}deg)`
-          }}
-        >
-          <Gem className="w-5 h-5" />
-        </div>
-        
-        <div 
-          className="absolute bottom-28 right-32 text-primary/30 transition-transform duration-350 ease-out"
-          style={{
-            transform: `translate(${mousePosition.x * 18}px, ${mousePosition.y * -20}px) rotate(${mousePosition.y * -7}deg)`
-          }}
-        >
-          <Scissors className="w-6 h-6" />
-        </div>
-        
-        <div 
-          className="absolute top-40 left-1/2 text-secondary/30 transition-transform duration-450 ease-out"
-          style={{
-            transform: `translate(${mousePosition.x * -12}px, ${mousePosition.y * 18}px) rotate(${mousePosition.x * -5}deg)`
-          }}
-        >
-          <Palette className="w-8 h-8" />
-        </div>
-        
-        {/* Background blur elements */}
-        <div className="absolute top-20 left-10 w-32 h-32 bg-primary/5 rounded-full blur-xl animate-pulse"></div>
-        <div className="absolute bottom-32 right-20 w-24 h-24 bg-secondary/5 rounded-full blur-lg animate-pulse delay-1000"></div>
-        <div className="absolute top-1/2 left-1/4 w-16 h-16 bg-primary-light/5 rounded-full blur-md animate-pulse delay-500"></div>
+        <div className="absolute top-20 left-10 w-32 h-32 bg-primary/10 rounded-full blur-xl animate-pulse"></div>
+        <div className="absolute bottom-32 right-20 w-24 h-24 bg-secondary/10 rounded-full blur-lg animate-pulse delay-1000"></div>
+        <div className="absolute top-1/2 left-1/4 w-16 h-16 bg-primary-light/10 rounded-full blur-md animate-pulse delay-500"></div>
       </div>
 
       <div className="container mx-auto px-6 relative z-10 text-center">
