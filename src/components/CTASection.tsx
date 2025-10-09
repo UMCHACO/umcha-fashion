@@ -4,6 +4,7 @@ import { ArrowRight, Mail } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { useState } from "react";
 import { useToast } from "@/hooks/use-toast";
+import { Link } from "react-router-dom";
 
 export const CTASection = () => {
   const [email, setEmail] = useState("");
@@ -129,6 +130,21 @@ export const CTASection = () => {
             <div className="flex items-center gap-2">
               <div className="w-2 h-2 bg-secondary-light rounded-full animate-pulse delay-700"></div>
               <span className="text-sm">Returns Fixed</span>
+            </div>
+          </div>
+
+          {/* Footer Links */}
+          <div className="mt-12 pt-8 border-t border-primary-foreground/10">
+            <div className="flex flex-wrap items-center justify-center gap-6 text-sm text-primary-foreground/60">
+              <Link to="/privacy" className="hover:text-primary-foreground transition-colors">
+                Privacy Policy
+              </Link>
+              <span>•</span>
+              <Link to="/terms" className="hover:text-primary-foreground transition-colors">
+                Terms of Service
+              </Link>
+              <span>•</span>
+              <span>© 2025 UMCHA. All rights reserved.</span>
             </div>
           </div>
         </div>
