@@ -49,7 +49,7 @@ export const CTASection = () => {
       } else {
         toast({
           title: "Welcome to the waitlist!",
-          description: "We'll notify you when UMCHA launches"
+          description: "We'll notify you when UMCHA is available for you."
         });
         setEmail("");
       }
