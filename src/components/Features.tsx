@@ -1,5 +1,5 @@
 import { FeatureCard } from "@/components/FeatureCard";
-import { Globe, Brain, Monitor, BarChart3 } from "lucide-react";
+import { Globe, Brain, Monitor, RotateCcw, Package, Sparkles } from "lucide-react";
 
 export const Features = () => {
   const features = [
@@ -10,22 +10,34 @@ export const Features = () => {
       gradient: "from-primary/10 to-primary-light/5"
     },
     {
+      icon: RotateCcw,
+      title: "Hassle-Free Returns",
+      description: "AI-powered return management automatically processes returns, tracks refunds, and handles multi-platform return requests with zero hassle.",
+      gradient: "from-secondary/10 to-secondary-light/5"
+    },
+    {
+      icon: Package,
+      title: "Smart Return Analytics",
+      description: "Track all your returns in one place. Get insights on return patterns, refund status, and recommendations to reduce future returns with better sizing.",
+      gradient: "from-primary-light/10 to-secondary/5"
+    },
+    {
       icon: Brain,
       title: "AI Personal Shopper",
-      description: "Intelligent agents handle cart consolidation, returns automation, and personalized styling recommendations.",
-      gradient: "from-secondary/10 to-secondary-light/5"
+      description: "Intelligent agents handle cart consolidation, returns automation, and personalized styling recommendations to reduce returns.",
+      gradient: "from-secondary-light/10 to-primary/5"
     },
     {
       icon: Monitor,
       title: "Smart Wardrobe Sync",
       description: "Virtual closet management with AI-driven outfit suggestions and personalized style recommendations.",
-      gradient: "from-primary-light/10 to-secondary/5"
+      gradient: "from-primary/10 to-secondary-light/5"
     },
     {
-      icon: BarChart3,
-      title: "Customer Sizing and Try On",
-      description: "Enable fashion sellers to scale across platforms with unified dashboard management and analytics.",
-      gradient: "from-secondary-light/10 to-primary/5"
+      icon: Sparkles,
+      title: "Perfect Fit Guarantee",
+      description: "Advanced sizing AI and virtual try-on technology ensure you get the right fit the first time, minimizing returns.",
+      gradient: "from-secondary/10 to-primary-light/5"
     }
   ];
 
@@ -53,7 +65,7 @@ export const Features = () => {
         </div>
 
         {/* Features Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
           {features.map((feature, index) => (
             <div key={index} className="animate-in slide-in-from-bottom duration-700" style={{ animationDelay: `${index * 150}ms` }}>
               <FeatureCard {...feature} />
