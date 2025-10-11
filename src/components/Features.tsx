@@ -52,7 +52,7 @@ export const Features = () => {
           </div>
           
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-            Everything You Need for
+            Everything You Need to
             <span className="block text-transparent bg-gradient-primary bg-clip-text">
               Shop Fashion
             </span>
