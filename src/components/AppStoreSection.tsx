@@ -17,12 +17,12 @@ export const AppStoreSection = () => {
           </div>
 
           {/* Coming Soon Badge */}
-          <div className="text-center md:text-left">
+          <div className="text-center">
             <p className="text-2xl font-bold text-foreground mb-4">Coming Soon</p>
             <img 
               src={appStoreBadge} 
               alt="Download on the App Store" 
-              className="h-14 w-auto opacity-90 hover:opacity-100 transition-opacity cursor-not-allowed"
+              className="h-14 w-auto mx-auto opacity-90 hover:opacity-100 transition-opacity cursor-not-allowed"
             />
             
             <p className="text-muted-foreground max-w-md mt-4">
