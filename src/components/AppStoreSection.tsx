@@ -1,5 +1,5 @@
-import { Apple } from "lucide-react";
 import appIcon from "@/assets/umcha-app-icon.png";
+import appStoreBadge from "@/assets/app-store-badge.png";
 
 export const AppStoreSection = () => {
   return (
@@ -18,15 +18,14 @@ export const AppStoreSection = () => {
 
           {/* Coming Soon Badge */}
           <div className="text-center md:text-left">
-            <div className="inline-flex items-center gap-3 px-6 py-3 bg-card border border-primary/20 rounded-2xl shadow-soft mb-4">
-              <Apple className="w-8 h-8 text-foreground" />
-              <div>
-                <p className="text-sm text-muted-foreground font-medium">Coming Soon to</p>
-                <p className="text-xl font-bold text-foreground">Apple App Store</p>
-              </div>
-            </div>
+            <p className="text-2xl font-bold text-foreground mb-4">Coming Soon</p>
+            <img 
+              src={appStoreBadge} 
+              alt="Download on the App Store" 
+              className="h-14 w-auto opacity-90 hover:opacity-100 transition-opacity cursor-not-allowed"
+            />
             
-            <p className="text-muted-foreground max-w-md">
+            <p className="text-muted-foreground max-w-md mt-4">
               Get ready to experience seamless fashion shopping on iOS. 
               Join the waitlist to be notified when we launch.
             </p>
