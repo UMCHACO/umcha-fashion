@@ -102,7 +102,8 @@ export const Hero = () => {
 
         {/* SEO Description */}
         <p className="text-lg md:text-xl text-primary-foreground/70 mb-8 max-w-3xl mx-auto leading-relaxed">
-          Shop all fashion brands in one place. UMCHA consolidates your entire fashion life—AI-powered styling, one-click returns across platforms, and intelligent wardrobe management. Experience the future of fashion e-commerce with personalized outfit recommendations, hassle-free return tracking, and seamless cross-brand shopping. Your AI concierge for effortless style, smarter purchases, and zero return headaches.
+        Revolutionizing fashion e-commerce with AI-powered personal shopping
+        and seamless cross-platform management        
         </p>
 
         {/* Email Input & CTA */}
