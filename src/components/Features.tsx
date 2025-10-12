@@ -54,14 +54,14 @@ export const Features = () => {
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
             Everything You Need to
             <span className="block text-transparent bg-gradient-primary bg-clip-text">
-              Shop Fashion
+              Shop Fashion Smarter
             </span>
           </h2>
           
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            From AI-powered personal shopping to seamless platform integration, 
-            we've reimagined every aspect of fashion e-commerce.
-          </p>
+          <h3 className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+            From AI-powered personal styling to seamless multi-brand shopping and hassle-free returns, 
+            we've reimagined every aspect of fashion e-commerce for the modern shopper.
+          </h3>
         </div>
 
         {/* Features Grid */}

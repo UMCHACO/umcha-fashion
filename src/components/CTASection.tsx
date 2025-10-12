@@ -81,16 +81,16 @@ export const CTASection = () => {
 
           {/* Heading */}
           <h2 className="text-4xl md:text-6xl font-bold text-primary-foreground mb-6">
-            Ready to Transform
+            Start Your Fashion
             <span className="block text-transparent bg-gradient-to-r from-secondary-light to-primary-light bg-clip-text">
-              Your Fashion Journey?
+              Revolution Today
             </span>
           </h2>
 
           {/* Description */}
           <p className="text-xl text-primary-foreground/80 mb-12 max-w-2xl mx-auto leading-relaxed">
-            Join thousands of fashion enthusiasts and sellers who are already revolutionizing 
-            their e-commerce experience with UMCHA's AI-powered platform.
+            Join the waitlist for early access to AI-powered styling, effortless multi-brand shopping, 
+            and intelligent return management. Be among the first to experience the future of fashion.
           </p>
 
           {/* Email Input & CTA Buttons */}
@@ -110,8 +110,9 @@ export const CTASection = () => {
                 onClick={handleJoinWaitlist}
                 disabled={isLoading}
                 className="group whitespace-nowrap"
+                aria-label="Join UMCHA waitlist now for priority access"
               >
-                {isLoading ? "Joining..." : "Join Waitlist Now"}
+                {isLoading ? "Joining..." : "Claim Your Spot"}
                 {!isLoading && <ArrowRight className="ml-2 w-5 h-5 transition-transform group-hover:translate-x-1" />}
               </Button>
             </div>

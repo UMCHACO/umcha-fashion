@@ -70,7 +70,7 @@ export const Hero = () => {
       <div className="absolute inset-0 z-0">
         <img 
           src={heroImage} 
-          alt="UMCHA Fashion Technology" 
+          alt="AI-powered fashion shopping app with smart wardrobe management and one-click returns across all brands" 
           className="w-full h-full object-cover opacity-20"
         />
         <div className="absolute inset-0 bg-gradient-hero/80"></div>
@@ -96,14 +96,13 @@ export const Hero = () => {
         </h1>
 
         {/* Subtitle */}
-        <p className="text-xl md:text-2xl text-primary-foreground/90 mb-4 font-light">
-          Your Fashion Super App
-        </p>
+        <h2 className="text-xl md:text-2xl text-primary-foreground/90 mb-4 font-light">
+          The AI Fashion Stylist & Shopping Super App
+        </h2>
 
-        {/* Description */}
-        <p className="text-lg md:text-xl text-primary-foreground/70 mb-12 max-w-3xl mx-auto leading-relaxed">
-          Revolutionizing fashion e-commerce with AI-powered personal shopping
-          and seamless cross-platform management
+        {/* SEO Description */}
+        <p className="text-lg md:text-xl text-primary-foreground/70 mb-8 max-w-3xl mx-auto leading-relaxed">
+          Shop all fashion brands in one place. UMCHA consolidates your entire fashion life—AI-powered styling, one-click returns across platforms, and intelligent wardrobe management. Experience the future of fashion e-commerce with personalized outfit recommendations, hassle-free return tracking, and seamless cross-brand shopping. Your AI concierge for effortless style, smarter purchases, and zero return headaches.
         </p>
 
         {/* Email Input & CTA */}
@@ -122,8 +121,9 @@ export const Hero = () => {
             onClick={handleJoinWaitlist}
             disabled={isLoading}
             className="group whitespace-nowrap"
+            aria-label="Join UMCHA waitlist for early access"
           >
-            {isLoading ? "Joining..." : "Join Waitlist"}
+            {isLoading ? "Joining..." : "Get Early Access"}
             {!isLoading && <ArrowRight className="ml-2 w-5 h-5 transition-transform group-hover:translate-x-1" />}
           </Button>
         </div>

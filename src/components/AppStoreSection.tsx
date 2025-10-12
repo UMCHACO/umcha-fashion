@@ -11,7 +11,7 @@ export const AppStoreSection = () => {
             <div className="absolute inset-0 bg-primary/20 blur-3xl rounded-full"></div>
             <img 
               src={appIcon} 
-              alt="UMCHA App Icon" 
+              alt="UMCHA iOS app icon - fashion super app with AI styling and shopping assistant" 
               className="w-40 h-40 md:w-48 md:h-48 rounded-3xl shadow-elegant relative z-10 animate-in zoom-in duration-700"
             />
           </div>
@@ -21,7 +21,7 @@ export const AppStoreSection = () => {
             <p className="text-2xl font-bold text-foreground mb-4">Coming Soon</p>
             <img 
               src={appStoreBadge} 
-              alt="Download on the App Store" 
+              alt="Download UMCHA fashion app on the Apple App Store - coming soon" 
               className="h-14 w-auto mx-auto opacity-90 hover:opacity-100 transition-opacity cursor-not-allowed"
             />
             
