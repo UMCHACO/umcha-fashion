@@ -147,7 +147,7 @@ export const CTASection = () => {
                 Terms of Service
               </Link>
               <span>•</span>
-              <span>© 2025 UMCHA. All rights reserved.</span>
+              <span>© 2026 UMCHA. All rights reserved.</span>
             </div>
           </div>
         </div>
