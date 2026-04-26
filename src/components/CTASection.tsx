@@ -98,6 +98,8 @@ export const CTASection = () => {
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 max-w-lg w-full">
               <Input
                 type="email"
+                name="email"
+                autoComplete="email"
                 placeholder="Enter your email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}

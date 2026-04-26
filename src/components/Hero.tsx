@@ -91,7 +91,7 @@ export const Hero = () => {
         </div>
 
         {/* Main Heading */}
-        <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold text-transparent bg-gradient-to-r from-primary-light to-secondary bg-clip-text mb-6 leading-tight drop-shadow-2xl [text-shadow:2px_2px_2px_rgba(0,0,0,0.12)]">
+        <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold text-white/90 mb-6 leading-tight drop-shadow-2xl">
           UMCHA
         </h1>
 
@@ -110,6 +110,8 @@ export const Hero = () => {
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 max-w-lg mx-auto">
           <Input
             type="email"
+            name="email"
+            autoComplete="email"
             placeholder="Enter your email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
